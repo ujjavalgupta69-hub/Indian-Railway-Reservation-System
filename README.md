@@ -31,17 +31,12 @@ Python 3 → Core programming
  1
 The goal was to use lightweight and accessible tools so the project runs easily on any system.
  ▶
- ️ How to Run the Project
- 1. 
-2. 
-3. 
-4. 
-5. 
-Make sure Python is installed on your system.
- Download the project folder.
- Open the terminal inside the folder.
- Run the program using: 
-python main.py
+ ️ How to Run the Project 
+1.  Make sure Python is installed on your system.
+2.  Download the project folder.
+3.  Open the terminal inside the folder.
+4.  Run the program using: 
+5.  python main.py
  The database file 
 railway.db will be created automatically.
  No additional setup is required.
