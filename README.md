@@ -1,5 +1,5 @@
 Railway Ticket Reservation System
- A clean, simple, and professional (yet human-written) README
+ 
  📌 Project Overview
  This project is a Python + SQLite based Railway Ticket Reservation System. The main purpose behind
  creating this system was to learn how real reservation workflows operate—such as booking tickets,
